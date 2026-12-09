@@ -62,6 +62,7 @@ The repository is continuously updated as I solve new problems. Problem lists an
 | [0162-find-peak-element](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0162-find-peak-element) |
 | [0174-dungeon-game](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0174-dungeon-game) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0189-rotate-array](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0200-number-of-islands) |
 | [0212-word-search-ii](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0212-word-search-ii) |
@@ -230,6 +231,7 @@ The repository is continuously updated as I solve new problems. Problem lists an
 | [0062-unique-paths](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0062-unique-paths) |
 | [0149-max-points-on-a-line](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0149-max-points-on-a-line) |
 | [0166-fraction-to-recurring-decimal](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0166-fraction-to-recurring-decimal) |
+| [0189-rotate-array](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0202-happy-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0523-continuous-subarray-sum](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0523-continuous-subarray-sum) |
@@ -290,6 +292,7 @@ The repository is continuously updated as I solve new problems. Problem lists an
 | [0143-reorder-list](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0160-intersection-of-two-linked-lists) |
+| [0189-rotate-array](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0234-palindrome-linked-list) |
 | [0321-create-maximum-number](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0321-create-maximum-number) |
