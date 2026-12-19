@@ -23,6 +23,7 @@ The repository is continuously updated as I solve new problems. Problem lists an
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0004-median-of-two-sorted-arrays) |
+| [0015-3sum](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0027-remove-element) |
@@ -281,6 +282,7 @@ The repository is continuously updated as I solve new problems. Problem lists an
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0005-longest-palindromic-substring) |
+| [0015-3sum](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0019-remove-nth-node-from-end-of-list) |
@@ -367,6 +369,7 @@ The repository is continuously updated as I solve new problems. Problem lists an
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0047-permutations-ii) |
