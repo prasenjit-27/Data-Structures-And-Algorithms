@@ -115,6 +115,7 @@ The repository is continuously updated as I solve new problems. Problem lists an
 | [1552-magnetic-force-between-two-balls](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/1552-magnetic-force-between-two-balls) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/2104-sum-of-subarray-ranges) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2974-minimum-number-game](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/2974-minimum-number-game) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -482,6 +483,7 @@ The repository is continuously updated as I solve new problems. Problem lists an
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/1544-make-the-string-great) |
+| [2104-sum-of-subarray-ranges](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/2104-sum-of-subarray-ranges) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [4054-count-shadow-pairs-i](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/4054-count-shadow-pairs-i) |
@@ -621,6 +623,7 @@ The repository is continuously updated as I solve new problems. Problem lists an
 | [0503-next-greater-element-ii](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0907-sum-of-subarray-minimums) |
+| [2104-sum-of-subarray-ranges](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/2104-sum-of-subarray-ranges) |
 | [4054-count-shadow-pairs-i](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/4054-count-shadow-pairs-i) |
 ## Manacher
 |  |
