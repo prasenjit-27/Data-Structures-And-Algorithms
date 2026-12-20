@@ -23,6 +23,7 @@ The repository is continuously updated as I solve new problems. Problem lists an
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0018-4sum) |
@@ -283,6 +284,7 @@ The repository is continuously updated as I solve new problems. Problem lists an
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0018-4sum) |
@@ -356,6 +358,7 @@ The repository is continuously updated as I solve new problems. Problem lists an
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0055-jump-game) |
 | [0135-candy](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0135-candy) |
