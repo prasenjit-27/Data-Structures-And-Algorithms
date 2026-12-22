@@ -22,6 +22,7 @@ The repository is continuously updated as I solve new problems. Problem lists an
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0015-3sum) |
@@ -129,6 +130,7 @@ The repository is continuously updated as I solve new problems. Problem lists an
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/prasenjit-27/Data-Structures-And-Algorithms/tree/master/0036-valid-sudoku) |
